@@ -22,3 +22,36 @@ footer{
   padding: 20px;
   text-align: center;
 }
+
+h1 {
+  color: #1b4d3a;
+}
+
+label {
+  display: block;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+input, select {
+  width: 100%;
+  max-width: 400px;
+  padding: 8px;
+  margin-top: 5px;
+}
+
+button {
+  background-color: #1b4d3a;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  margin-top: 20px;
+  cursor: pointer;
+}
+
+main {
+  max-width: 700px;
+  margin: 20px auto;
+  background-color: white;
+  padding: 20px;
+}
