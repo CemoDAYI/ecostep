@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
-   <title>Calculator</title>
-   <link rel="stylesheet" href="css/style.css">
+    <title>Calculator - EcoStep</title>
+    <link rel="stylesheet" href="css/style.css">
   </head>
   <body>
     <nav>
@@ -12,11 +12,57 @@
       <a href="tips.html">Tips</a>
       <a href="about.html">About</a>
     </nav>
+
     <main>
-    <h1>Calculator</h1>
-  </main>
-  <footer>
-    <p>Made by Metehan, Cemal and Yahya for CS412.</p>
-  </footer>
+      <h1>Calculator</h1>
+
+      <form id="calc-form">
+        <label for="name">Your name</label>
+        <input type="text" id="name" name="name">
+
+        <label for="faculty">Faculty</label>
+        <select id="faculty" name="faculty">
+          <option value="engineering">Engineering</option>
+          <option value="business">Business</option>
+          <option value="arts">Arts and Social Sciences</option>
+          <option value="education">Education</option>
+          <option value="law">Law</option>
+        </select>
+
+        <label for="transport">How do you travel to university?</label>
+        <select id="transport" name="transport">
+          <option value="car">Car</option>
+          <option value="carpool">Carpool</option>
+          <option value="bus">Bus</option>
+          <option value="tram">Tram</option>
+          <option value="walk">Walking or bike</option>
+        </select>
+
+        <label for="km">Distance per day (km)</label>
+        <input type="number" id="km" name="km" value="10" min="0">
+
+        <label for="days">Days per week at university</label>
+        <input type="number" id="days" name="days" value="5" min="0" max="7">
+
+        <label for="diet">What do you usually eat?</label>
+        <select id="diet" name="diet">
+          <option value="meat">Meat most days</option>
+          <option value="average">A bit of everything</option>
+          <option value="vegetarian">Vegetarian</option>
+          <option value="vegan">Vegan</option>
+        </select>
+
+        <button type="submit">Calculate</button>
+      </form>
+
+      <p id="result-message"></p>
+    </main>
+
+    <footer>
+      <p>Made by Metehan, Cemal and Yahya for CS412.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/calculator.js"></script>
   </body>
 </html>
