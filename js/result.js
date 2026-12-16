@@ -1,10 +1,13 @@
 const footprint = localStorage.getItem("footprint");
+if (footprint == null) {
+  document.getElementById("footprint-text").textContent = "You have no result yet. Use the calculator to get started.";
+} else {
+  document.getElementById("footprint-text").textContent =
+    "Your weekly footprint: " + footprint + " kg CO2";
+}
 
-document.getElementById("footprint-text").textContent =
-  "Your weekly footprint: " + footprint + " kg CO2";
-
-  let level = "";
-  let tip = "";
+let level = "";
+let tip = "";
 
 if (footprint <= 38) {
   level = "Eco Hero";
