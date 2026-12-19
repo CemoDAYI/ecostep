@@ -55,3 +55,12 @@ main {
   background-color: white;
   padding: 20px;
 }
+
+.button {
+  display: inline-block;
+  background-color: #1b4d3a;
+  color: white;
+  padding: 12px 24px;
+  text-decoration: none;
+  margin-top: 20px;
+}
