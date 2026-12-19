@@ -17,4 +17,16 @@ const dietFactors = {
   vegan: 2.9,
 };
 // Demo weekly footprints of other students (kg of CO2)
-const communityFootprints = [38, 52, 41, 65, 30, 47];
+const communityFootprints = [
+  { faculty: "engineering", footprint: 38 },
+  { faculty: "engineering", footprint: 52 },
+  { faculty: "engineering", footprint: 44 },
+  { faculty: "business", footprint: 41 },
+  { faculty: "business", footprint: 72 },
+  { faculty: "arts", footprint: 65 },
+  { faculty: "arts", footprint: 35 },
+  { faculty: "education", footprint: 30 },
+  { faculty: "education", footprint: 49 },
+  { faculty: "law", footprint: 47 },
+  { faculty: "law", footprint: 58 },
+];

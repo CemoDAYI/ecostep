@@ -64,3 +64,18 @@ main {
   text-decoration: none;
   margin-top: 20px;
 }
+
+input, select{
+  box-sizing: border-box;
+}
+
+nav {
+  display:flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+nav a:focus-visible {
+  outline: 2px solid white;
+  outline-offset: 3px;
+}
