@@ -1,18 +1,21 @@
-const footprint = localStorage.getItem("footprint");
-if (footprint == null) {
-  document.getElementById("footprint-text").textContent = "You have no result yet. Use the calculator to get started.";
-} else {
-  document.getElementById("footprint-text").textContent =
-    "Your weekly footprint: " + footprint + " kg CO2";
+const saved = localStorage.getItem("footprint");
+const footprintText = document.getElementById("footprint-text");
 
+if (saved === null) {
+  footprintText.textContent =
+    "You have no result yet. Use the calculator to get started.";
+} else {
+  // localStorage stores everything as a string, so convert to a number
+  const footprint = Number(saved);
+  footprintText.textContent = "Your weekly footprint: " + footprint + " kg CO2";
 
   let level = "";
   let tip = "";
 
-  if (footprint <= 38) {
+  if (footprint <= levelLimits.hero) {
     level = "Eco Hero";
     tip = "Great job! Keep it up.";
-  } else if (footprint <= 76) {
+  } else if (footprint <= levelLimits.onTheWay) {
     level = "On the Way";
     tip = "Try to use the bus or tram more often.";
   } else {

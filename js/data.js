@@ -30,3 +30,12 @@ const communityFootprints = [
   { faculty: "law", footprint: 47 },
   { faculty: "law", footprint: 58 },
 ];
+// Number of days in a week (used for weekly totals)
+const DAYS_PER_WEEK = 7;
+
+// Level limits in kg CO2 per week.
+// These are our own bands, based on the range of our model.
+const levelLimits = {
+  hero: 30,
+  onTheWay: 50,
+};
