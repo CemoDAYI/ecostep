@@ -9,7 +9,7 @@ form.addEventListener("submit", function (event) {
   const diet = document.getElementById("diet").value;
 
   const transportTotal = km * days * transportFactors[transport];
-  const foodTotal = dietFactors[diet] * 7;
+  const foodTotal = dietFactors[diet] * DAYS_PER_WEEK;
   const total = transportTotal + foodTotal;
 
   const rounded = Math.round(total * 10) / 10;
