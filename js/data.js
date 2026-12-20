@@ -32,10 +32,20 @@ const communityFootprints = [
 ];
 // Number of days in a week (used for weekly totals)
 const DAYS_PER_WEEK = 7;
+// Number of weeks in a year (used to turn yearly flights into weekly)
+const WEEKS_PER_YEAR = 52;
 
 // Level limits in kg CO2 per week.
 // These are our own bands, based on the range of our model.
 const levelLimits = {
   hero: 30,
   onTheWay: 50,
+};
+
+//per year (kg of CO2 for all flights in one year)
+const flightFactors = {
+  none: 0,
+  occasional: 500,
+  regular: 1200,
+  frequent: 2500,
 };
