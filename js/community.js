@@ -16,15 +16,27 @@ function showAverage(){
   }
   const average = Math.round((sum / students.length) * 10) / 10;
   document.getElementById("average-text").textContent = "The average weekly footprint of students: " + average + " kg CO2";
-}
 
+  //Compare the user's result with the average
+  const saved = localStorage.getItem("footprint");
+  const youText = document.getElementById("you-text");
+
+  if(saved === null){
+    youText.textContent = "You have no result yet. Use the calculator to get started.";
+    return;
+  }
+  const footprint =Number(saved);
+  const difference = Math.round(Math.abs(footprint - average) * 10 ) / 10;
+  let comparison = "the same as the average.";
+  if(footprint < average){
+    comparison = difference + " kg below the average.";
+  }else if (footprint > average){
+    comparison = difference + " kg above the average.";
+  }
+  youText.textContent = "Your weekly footprint is " + footprint + " kg CO2, " + comparison;
+  
+}
+//Open the page with the student's own faculty
+facultyFilter.value = localStorage.getItem("faculty") || "all";
 facultyFilter.addEventListener("change", showAverage);
-showAverage();
-
-const footprint = localStorage.getItem("footprint");
-if(footprint == null){
-  document.getElementById("you-text").textContent = "You have no result yet. Use the calculator to get started.";
-
-}else{
-  document.getElementById("you-text").textContent = "Your weekly footprint is: " + footprint + " kg CO2";
-}
+showAverage(); 
