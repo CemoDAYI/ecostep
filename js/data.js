@@ -39,7 +39,7 @@ const WEEKS_PER_YEAR = 52;
 // These are our own bands, based on the range of our model.
 const levelLimits = {
   hero: 30,
-  onTheWay: 50,
+  onTheWay: 55,
 };
 
 //per year (kg of CO2 for all flights in one year)
@@ -48,4 +48,16 @@ const flightFactors = {
   occasional: 500,
   regular: 1200,
   frequent: 2500,
+};
+
+
+// One tip for each category. The result page shows the tip
+// for the category with the biggest share of the footprint.
+const tipsByCategory = {
+  transport:
+    "Transport is your biggest share. Walk or cycle for short trips, take the tram or bus, and share a car when you can.",
+  food:
+    "Food is your biggest share. Try plant-based meals a few days a week and buy local, seasonal food.",
+  flights:
+    "Flying is your biggest share. Try fewer, longer trips, and take the train or bus for shorter journeys.",
 };

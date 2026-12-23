@@ -9,6 +9,13 @@ if (saved === null) {
   const footprint = Number(saved);
   footprintText.textContent = "Your weekly footprint: " + footprint + " kg CO2";
 
+  // The calculator saves the category with the biggest share
+  // (transport, food or flights). Older results do not have it.
+  const biggest = localStorage.getItem("biggest");
+  const personalTip =
+    tipsByCategory[biggest] ||
+    "Calculate again to get a tip for your biggest source of emissions.";
+
   let level = "";
   let tip = "";
 
@@ -17,10 +24,10 @@ if (saved === null) {
     tip = "Great job! Keep it up.";
   } else if (footprint <= levelLimits.onTheWay) {
     level = "On the Way";
-    tip = "Try to use the bus or tram more often.";
+    tip = personalTip;
   } else {
     level = "Needs Action";
-    tip = "Try to walk or share a car, and eat less meat.";
+    tip = personalTip;
   }
 
   document.getElementById("level-text").textContent = "Your level: " + level;
