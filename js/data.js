@@ -45,9 +45,9 @@ const levelLimits = {
 //per year (kg of CO2 for all flights in one year)
 const flightFactors = {
   none: 0,
-  occasional: 500,
-  regular: 1200,
-  frequent: 2500,
+  occasional: 400,
+  regular: 1050,
+  frequent: 1950,
 };
 
 
